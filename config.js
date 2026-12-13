@@ -1,4 +1,4 @@
 
 window.CTI_CONFIG = {
-  API_BASE: "https://backend-4-root--Maarckz.replit.app",
+  API_BASE: "'https://api.4root.com.br/cti'",
 };
